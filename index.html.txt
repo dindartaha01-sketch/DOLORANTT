@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Hedef Avcısı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game">
+        <div id="hud">
+            <div class="info">⭐ Puan: <span id="score">0</span></div>
+            <div class="info">🔫 Mermi: <span id="ammo">30</span></div>
+        </div>
+
+        <div id="crosshair">+</div>
+
+        <div id="startScreen">
+            <h1>🎯 HEDEF AVCISI</h1>
+            <p>3D FPS MACERASI</p>
+            <button id="startButton">OYUNA BAŞLA</button>
+        </div>
+
+        <div id="mobileControls">
+            <button id="fireButton">ATEŞ</button>
+        </div>
+    </div>
+
+    <script type="module" src="game.js"></script>
+
+</body>
+</html>
